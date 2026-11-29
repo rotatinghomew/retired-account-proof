@@ -1,0 +1,148 @@
+{
+  "facts": {
+    "accounts": [
+      [
+        "acct-record",
+        "p-7",
+        "资料保管"
+      ],
+      [
+        "acct-race",
+        "p-7",
+        "参赛"
+      ],
+      [
+        "acct-other",
+        "p-9",
+        "参赛"
+      ]
+    ],
+    "stations": [
+      [
+        "lion",
+        "trust-v1"
+      ],
+      [
+        "jade",
+        "trust-v2"
+      ]
+    ],
+    "proof_index": [
+      [
+        "cert-4",
+        "sprint-final",
+        "acct-race",
+        "w-c4",
+        5,
+        105
+      ],
+      [
+        "cert-9",
+        "relay-final",
+        "acct-race",
+        "w-c9",
+        23,
+        109
+      ],
+      [
+        "cert-11",
+        "relay-final",
+        "acct-other",
+        "w-c11",
+        23,
+        109
+      ]
+    ],
+    "record_holds": [
+      [
+        "case-V",
+        "cert-4",
+        28,
+        71,
+        "evidence-review"
+      ]
+    ]
+  },
+  "observations": [
+    {
+      "arrived_at": 14,
+      "issuer": "delivery",
+      "kind": "received",
+      "id": "d-4",
+      "claims": {
+        "proof": "cert-4",
+        "received_at": 13,
+        "receipt": "w-c4"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImRlbGl2ZXJ5In0.eyJpc3MiOiJkZWxpdmVyeSIsInJlZiI6ImQtNCIsImtpbmQiOiJyZWNlaXZlZCIsInByb29mIjoiY2VydC00IiwicmVjZWl2ZWRfYXQiOjEzLCJyZWNlaXB0Ijoidy1jNCJ9.LII3zIq5ueJFz8bwGuzjDeTXjoXjzF_aiNLt_FYYbiiXCPjPREXj7jWew_dYEzxcgjzVcAbZjxLBq9Aru1AtCg"
+    },
+    {
+      "arrived_at": 25,
+      "issuer": "office",
+      "kind": "signing-completed",
+      "id": "sig-9",
+      "claims": {
+        "proof": "cert-9",
+        "signed_at": 21
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6Im9mZmljZSJ9.eyJpc3MiOiJvZmZpY2UiLCJyZWYiOiJzaWctOSIsImtpbmQiOiJzaWduaW5nLWNvbXBsZXRlZCIsInByb29mIjoiY2VydC05Iiwic2lnbmVkX2F0IjoyMX0.oz1JZBnUl3H8T9g4l1mObfbrjLKOPNgmL24D-8KompCx0F6nz8fHTpxvj5Tzq7usURv0aTQQgVw6BADfBuBJAQ"
+    },
+    {
+      "arrived_at": 34,
+      "issuer": "account",
+      "kind": "erase-request",
+      "id": "re-1",
+      "claims": {
+        "account": "acct-race",
+        "session": "test-auth-11"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImFjY291bnQifQ.eyJpc3MiOiJhY2NvdW50IiwicmVmIjoicmUtMSIsImtpbmQiOiJlcmFzZS1yZXF1ZXN0IiwiYWNjb3VudCI6ImFjY3QtcmFjZSIsInNlc3Npb24iOiJ0ZXN0LWF1dGgtMTEifQ.rI2hSc60SnLNkXCGDQUjHUUhJCywk4T2mhUWNHt-_DxjdZA2CcCP_k5-5PzMgLbkzIeSQtEGDmnqm0xtqpBmAg"
+    },
+    {
+      "arrived_at": 42,
+      "issuer": "account",
+      "kind": "erase-effective",
+      "id": "re-2",
+      "claims": {
+        "account": "acct-race",
+        "request": "re-1"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImFjY291bnQifQ.eyJpc3MiOiJhY2NvdW50IiwicmVmIjoicmUtMiIsImtpbmQiOiJlcmFzZS1lZmZlY3RpdmUiLCJhY2NvdW50IjoiYWNjdC1yYWNlIiwicmVxdWVzdCI6InJlLTEifQ.IUEXrogp9Jsdl2yRfAJlGBb6v0g8iHVeulTOYhyYWn7XXBeNXBtR-TUds0yO6clQWN6rMhi_PpxfzoJRB-OUDw"
+    },
+    {
+      "arrived_at": 46,
+      "issuer": "delivery",
+      "kind": "received",
+      "id": "d-9",
+      "claims": {
+        "proof": "cert-9",
+        "received_at": 45,
+        "receipt": "w-c9"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImRlbGl2ZXJ5In0.eyJpc3MiOiJkZWxpdmVyeSIsInJlZiI6ImQtOSIsImtpbmQiOiJyZWNlaXZlZCIsInByb29mIjoiY2VydC05IiwicmVjZWl2ZWRfYXQiOjQ1LCJyZWNlaXB0Ijoidy1jOSJ9.XqDPqm4t5XicVDUhsUivSZAfMIDO0x0VZUI0DtvQOE7LxVDnmx1TWRSGt5Rwo3zs6tKn2CXeivNi5LIxUZMTCg"
+    },
+    {
+      "arrived_at": 51,
+      "issuer": "jade",
+      "kind": "trust-snapshot",
+      "id": "pub-2",
+      "claims": {
+        "snapshot": "trust-v2",
+        "issuer": "league",
+        "key": "league-key-2"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImphZGUifQ.eyJpc3MiOiJqYWRlIiwicmVmIjoicHViLTIiLCJraW5kIjoidHJ1c3Qtc25hcHNob3QiLCJzbmFwc2hvdCI6InRydXN0LXYyIiwiaXNzdWVyIjoibGVhZ3VlIiwia2V5IjoibGVhZ3VlLWtleS0yIn0.Zpmna5-G1fa4vVHif937Lc28v3XPzqi_l0DDJqcafa6_gPLST3RCO59zGzYd6LcG7ESjyRXqL6wJd65-qcn_CA"
+    },
+    {
+      "arrived_at": 71,
+      "issuer": "privacy",
+      "kind": "hold-ended",
+      "id": "h-1",
+      "claims": {
+        "case": "case-V",
+        "proof": "cert-4"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InByaXZhY3kifQ.eyJpc3MiOiJwcml2YWN5IiwicmVmIjoiaC0xIiwia2luZCI6ImhvbGQtZW5kZWQiLCJjYXNlIjoiY2FzZS1WIiwicHJvb2YiOiJjZXJ0LTQifQ.SjaAaoxY3TgHERsPYe3BL95yo9mhSmEQHnnpDUSn3XZ7CmeZnZnNXmkyRWlm3G6FfuOSZtYptC0JjfDcw3AZDw"
+    }
+  ]
+}

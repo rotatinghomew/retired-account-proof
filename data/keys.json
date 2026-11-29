@@ -1,0 +1,37 @@
+{
+  "delivery": {
+    "crv": "Ed25519",
+    "x": "CFHZ596Cwdw5oTP3tx5N3TDGWP_3fdt7E0BVufNT4Xg",
+    "kty": "OKP"
+  },
+  "office": {
+    "crv": "Ed25519",
+    "x": "hc1EUbzLXY74ZPMIk5ILVSdlX5ho7Kbr5joYyr-hySU",
+    "kty": "OKP"
+  },
+  "account": {
+    "crv": "Ed25519",
+    "x": "-KJnwwmky4rf_n6kr6WmqDUaalwlb8a8O2bNaGPcq1A",
+    "kty": "OKP"
+  },
+  "jade": {
+    "crv": "Ed25519",
+    "x": "XcKy6eZUf9TKefWtbUkyrQ7IC9Nhlf5dlkp3YtfEld8",
+    "kty": "OKP"
+  },
+  "privacy": {
+    "crv": "Ed25519",
+    "x": "YrB2hYsjHJKOoCCdfSMt43acYV3uyyuUHEQ_p5zoJh4",
+    "kty": "OKP"
+  },
+  "league-key-2": {
+    "crv": "Ed25519",
+    "x": "oQ6lT_oJpD-kS0HhpxdqdksFtqI29GD4z7eOzSU0OF8",
+    "kty": "OKP"
+  },
+  "ratified-delivery": {
+    "crv": "Ed25519",
+    "x": "vqz9Xxc1PN4SE7LD47nXT3FIdVcdSJRHWnXCjMFWqqY",
+    "kty": "OKP"
+  }
+}
