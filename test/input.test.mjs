@@ -32,6 +32,7 @@ test('本地入口可按到达时刻读取来源并保持原始证据', async (c
     assert.equal(response.status, 200);
     return response.json();
   };
+  assert.deepEqual(await read('/healthz'), { status: 'ready' });
   assert.deepEqual(await read('/catalog'), facts);
   assert.deepEqual(await read('/keys'), keys);
   const firstAt = observations[0].arrived_at;

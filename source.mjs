@@ -15,6 +15,7 @@ export function createSource() {
       response.end(JSON.stringify(value));
     };
     if (request.method !== 'GET') return send(405, { message: '资料接口只接受读取' });
+    if (url.pathname === '/healthz') return send(200, { status: 'ready' });
     if (url.pathname === '/catalog') return send(200, facts);
     if (url.pathname === '/keys') return send(200, publicKeys);
     if (url.pathname === '/events') {
