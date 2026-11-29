@@ -33,5 +33,25 @@
     "crv": "Ed25519",
     "x": "vqz9Xxc1PN4SE7LD47nXT3FIdVcdSJRHWnXCjMFWqqY",
     "kty": "OKP"
+  },
+  "identity": {
+    "crv": "Ed25519",
+    "x": "t0STaGYsVeCMNgMWIetvn6jSvec6vUKktx8aegWGKcE",
+    "kty": "OKP"
+  },
+  "account-2": {
+    "crv": "Ed25519",
+    "x": "OI8RFE5EpjrUA_NPDIY3t6atBEt0pw1iJ1QopNYNgag",
+    "kty": "OKP"
+  },
+  "league-key-3": {
+    "crv": "Ed25519",
+    "x": "el4D9_q5-7dPluXIZu8tNZsGEOJt74uYsm7DRg_lRso",
+    "kty": "OKP"
+  },
+  "ratified-delivery-2": {
+    "crv": "Ed25519",
+    "x": "0vrG3pxU7KjBloN_vppuarnRDClOyYWVbjkFu52GelE",
+    "kty": "OKP"
   }
 }

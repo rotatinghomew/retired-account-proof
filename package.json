@@ -8,6 +8,7 @@
   },
   "scripts": {
     "start": "node source.mjs",
+    "erasure": "node erasure.mjs",
     "test": "node --test"
   }
 }

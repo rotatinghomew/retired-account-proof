@@ -88,6 +88,18 @@
       "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6Im9mZmljZSJ9.eyJpc3MiOiJvZmZpY2UiLCJyZWYiOiJzaWctOSIsImtpbmQiOiJzaWduaW5nLWNvbXBsZXRlZCIsInByb29mIjoiY2VydC05Iiwic2lnbmVkX2F0IjoyMX0.oz1JZBnUl3H8T9g4l1mObfbrjLKOPNgmL24D-8KompCx0F6nz8fHTpxvj5Tzq7usURv0aTQQgVw6BADfBuBJAQ"
     },
     {
+      "arrived_at": 33,
+      "issuer": "identity",
+      "kind": "auth-confirmed",
+      "id": "au-11",
+      "claims": {
+        "account": "acct-race",
+        "session": "test-auth-11",
+        "confirmed_at": 33
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImlkZW50aXR5In0.eyJpc3MiOiJpZGVudGl0eSIsInJlZiI6ImF1LTExIiwia2luZCI6ImF1dGgtY29uZmlybWVkIiwiYWNjb3VudCI6ImFjY3QtcmFjZSIsInNlc3Npb24iOiJ0ZXN0LWF1dGgtMTEiLCJjb25maXJtZWRfYXQiOjMzfQ.m2pxWxB0J117D_Z0pM9MsZt7HlcNkzewdGhfT6f4py5DEaxUt9QHNoNxmDu9YBLR8rJgh5a_UsyfsO_CoH3fBg"
+    },
+    {
       "arrived_at": 34,
       "issuer": "account",
       "kind": "erase-request",
